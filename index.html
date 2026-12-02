@@ -5,6 +5,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sarah Shi</title>
+    <meta name="description" content="Sarah C. Shi is a Ph.D. student in Earth and Planetary Science at UC Berkeley.">
+    <meta property="og:title" content="Sarah C. Shi">
+    <meta property="og:description" content="Ph.D. student in Earth and Planetary Science at UC Berkeley.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sarahshi.github.io/">
+    <meta property="og:image" content="https://sarahshi.github.io/img/web/og_card.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="style.css">
     <script src="scripts.js" defer></script>
     <link rel="apple-touch-icon" sizes="180x180" href="img/favicon_180.png">
@@ -13,52 +22,40 @@
 </head>
 
 <body id="body">
-    <button id="site_menu_button" class="site-menu" type="button" aria-label="Open site menu" aria-controls="dropdown-menu" aria-expanded="false">
-        <img id="plusSign" width="60" alt="" src="img/plus.svg">
-        <img id="xSign" width="60" alt="" src="img/whitecross.svg" hidden>
-    </button>
-    <nav aria-label="Site navigation">
-        <ul id="dropdown-menu" hidden>
-            <li>
-                <a href="#home">Homepage</a>
-            </li>
-            <li>
-                <a href="#research">Research</a>
-            </li>
-            <li>
-                <a href="#code">Code</a>
-            </li>
-            <li>
-                <a href="#publications">Publications</a>
-            </li>
-            <li>
-                <a href="#teaching">Teaching</a>
-            </li>
-            <li>
-                <a href="#field">Field</a>
-            </li>
-        </ul>
-    </nav>
+    <header class="site-header">
+        <button id="site_menu_button" class="site-menu" type="button"
+                aria-label="Open site menu" aria-controls="dropdown-menu" aria-expanded="false">
+            <span class="site-menu__bar"></span>
+            <span class="site-menu__bar"></span>
+            <span class="site-menu__bar"></span>
+        </button>
+        <nav class="site-nav" aria-label="Site navigation">
+            <ul id="dropdown-menu">
+                <li><a href="cv/SCS_CV_Autumn26.pdf" target="_blank">C.V.</a></li>
+                <li><a href="#research">Research</a></li>
+                <li><a href="#code">Code</a></li>
+                <li><a href="#publications">Publications</a></li>
+                <li><a href="#teaching">Teaching</a></li>
+                <li><a href="#field">Field</a></li>
+            </ul>
+        </nav>
+    </header>
 
     <main>
         <section id="home" class="full-screen-section home-bg">
-            <div style="margin-left: 1.4rem; margin-right: 1.4rem; padding-top: 3rem; line-height: 1.2;">
-                <h1>Sarah C. Shi (史恂如)</h1>
-                <!-- <br> -->
-                <h3><span>
-                    <a class="custom-links" href="mailto:sarahshi@berkeley.edu">sarahshi@berkeley.edu</a> / <a class="custom-links" href="https://github.com/sarahshi/sarahshi.github.io/blob/main/cv/SCS_CV_Autumn26.pdf" target="_blank">C.V.</a> / <a class="custom-links" href="https://github.com/sarahshi" target="_blank">GitHub</a> / <a class="custom-links" href="https://scholar.google.com/citations?user=43_P_2IAAAAJ&hl=en" target="_blank">Google Scholar</a>
-                </span></h3>
+            <div class="home-text">
+                <h1>Sarah C. Shi <span style="white-space: nowrap">(<span lang="zh">史恂如</span>)</span></h1>
+                <h3>
+                    <a href="mailto:sarahshi@berkeley.edu">sarahshi@berkeley.edu</a> / <a href="cv/SCS_CV_Autumn26.pdf" target="_blank">C.V.</a> / <a href="https://github.com/sarahshi" target="_blank">GitHub</a> / <a href="https://scholar.google.com/citations?user=43_P_2IAAAAJ&hl=en" target="_blank">Google Scholar</a>
+                </h3>
 
-                <h6>I am a Ph.D. student in the Department of Earth and Planetary Science at UC Berkeley, advised by Professor Penny Wieser. My research is at the intersection of volcanology, geochemistry, and machine learning. I am interested in how minerals and melt inclusions record information about Earth's magmatic systems — information that can help us better understand eruption triggers, crustal processes, and how we understand our planet. <br><br>
+                <p>I am a Ph.D. student in the Department of Earth and Planetary Science at UC Berkeley, advised by Professor Penny Wieser. My research is at the intersection of volcanology, geochemistry, and machine learning, with a focus on what minerals and melt inclusions can tell us about eruption triggers, crustal processes, and our planet.</p>
 
-                My research combines microanalysis and computational modeling to probe how magmas evolve and move through the crust prior to eruption. I have developed open-source tools like <a class="custom-links" href="https://github.com/sarahshi/PyIRoGlass" target="_blank">PyIRoGlass</a> for quantifying volatiles in volcanic glasses with Bayesian inference, and <a class="custom-links" href="https://github.com/sarahshi/mineralML" target="_blank">mineralML</a> for probabilistic mineral classification with machine learning. I am especially interested in making geochemistry more accessible and reproducible through open science. <br><br>
+                <p>I combine microanalysis and modeling, and I build open-source tools like <a href="https://github.com/sarahshi/PyIRoGlass" target="_blank">PyIRoGlass</a> for quantifying volatiles in glasses and <a href="https://github.com/sarahshi/mineralML" target="_blank">mineralML</a> for probabilistic mineral classification.</p>
 
-                Prior to starting my Ph.D. at Berkeley, I completed an M.Phil. at the University of Cambridge and my B.A. at Columbia University. Following my time in Cambridge, I worked as a Data Science Fellow in the Geoinformatics Research Group at the Lamont-Doherty Earth Observatory, Columbia University, where I developed open-source tools to streamline and automate geochemical data analysis. <br><br>
+                <p>I previously completed an M.Phil. at the University of Cambridge and my B.A. at Columbia University. Following my time in Cambridge, I worked as a Data Science Fellow in the Geoinformatics Research Group at the Lamont-Doherty Earth Observatory.</p>
 
-                Whilst I am not thinking about rocks, I enjoy hiking, rowing, fermenting things, and playing with sound.
-
-                <span class="rotating">꩜</span>
-                </h6>
+                <p>When I am not thinking about rocks, I enjoy hiking, biking, rowing, fermenting things, and playing with sound. <span class="rotating" aria-hidden="true">꩜</span></p>
             </div>
         </section>
 
@@ -66,57 +63,36 @@
             <div class="content-wrapper">
                 <div class="marquee">
                     <div>
-                        <span>
-                            <h2>Research</h2> 
-                        </span>
-                        <span>
-                            <h2>Research</h2>
-                        </span>
+                        <span><h2>Research</h2></span>
+                        <span aria-hidden="true"><h2>Research</h2></span>
                     </div>
                 </div>
 
-                <div style="padding-top: 0rem; padding-bottom: 0rem; line-height: 1.2;">
-                    <h6>I am captivated by how magma forms, migrates, and ultimately erupts at Earth's surface. Underlying each volcano lies a dynamic magmatic system shaped by storage, mixing, and transport through time. Minerals and melt inclusions serve as capsules, preserving records of these processes in their chemistry and textures. Through them, we can reconstruct the hidden histories of magmatic systems and better understand what leads to explosive volcanic activity.<br><br>
+                <p>I am interested in how magma forms, migrates, and ultimately erupts at Earth's surface. Underlying each volcano lies a dynamic magmatic system shaped by storage, mixing, and transport. Minerals and melt inclusions are capsules that preserve records of these processes in their chemistry and textures. We can use them to reconstruct the hidden histories of magmatic systems and better understand what leads to explosive volcanic activity. My work has taken me to Fuego in Guatemala, Poás in Costa Rica, Medicine Lake in California, and volcanoes across Iceland.</p>
 
-                    My research brings together microanalysis and modeling to investigate how magmas evolve and interact in the crust. I develop open-source tools that use Bayesian inference and machine learning to extract signals from complex geochemical data. These tools help reduce uncertainty, scale investigation across large datasets, and surface patterns that may not be obvious by eye. My current work focuses on two main questions: (1) How can we use diffusion chronometry and volatile measurements to constrain timescales of magma mixing and depths of magma storage before eruption? And (2) how can probabilistic machine learning approaches help classify minerals and melts in mapped scanning electron microscopy-energy dispersive X-ray Spectroscopy (SEM-EDS) data and large geochemical databases, revealing new relationships and improving data reliability?
-                    </h6>
-                </div>
+                <p>I develop open-source tools to these ends, using Bayesian inference and machine learning. These tools help reduce uncertainty, scale investigations across large datasets, and reveal patterns that may not be immediately obvious. My current work focuses on two main questions: (1) How can we use diffusion chronometry and volatile measurements to constrain timescales of magma mixing and depths of magma storage before eruption? And (2) how can probabilistic machine learning approaches help classify minerals and melts in SEM-EDS maps and large geochemical databases, to reveal new patterns and relationships?</p>
+
+                <figure class="figure-wide">
+                    <img loading="lazy" decoding="async" width="2500" height="1137" src="img/web/MH0811_EBSD_EDS_web.webp" alt="Side-by-side EBSD and mineralML EDS phase maps of a Mount Hood andesite">
+                    <figcaption>A co-collected EBSD and EDS (processed with <a href="https://github.com/sarahshi/mineralML" target="_blank">mineralML</a>) phase map of a Mount Hood andesite. EDS mapping picks out interstitial glass that EBSD cannot index and resolves zoning in plagioclase and pyroxene.</figcaption>
+                </figure>
+
+                <figure class="figure-wide">
+                    <img loading="lazy" decoding="async" width="4166" height="1770" src="img/web/ftir_fitting.webp" alt="FTIR spectrum with fitted baselines and H2O and CO2 peaks">
+                    <figcaption>Quantifying H<sub>2</sub>O and CO<sub>2</sub> in volcanic glasses by fitting FTIR baselines with <a href="https://github.com/sarahshi/PyIRoGlass" target="_blank">PyIRoGlass</a>.</figcaption>
+                </figure>
 
                 <div class="columns">
                     <div class="column">
                         <figure>
-                            <img style="padding-left: 25px; width: 100%" src="img/latentspace_small.png" alt="Autoencoder">
-                            <figcaption>Leveraging neural networks with sequential, transfer learning for probabilistic classification and reconstruction to classify minerals both in EDS maps and geochemical databases.</figcaption>
+                            <img loading="lazy" decoding="async" width="1588" height="1482" src="img/web/mis_.webp" alt="Olivine crystals hosting melt inclusions">
+                            <figcaption>Probing syn-eruptive dynamics of the Fuego 2018 eruption with diffusion chronometry in olivine and volatiles in melt inclusions.</figcaption>
                         </figure>
                     </div>
                     <div class="column">
                         <figure>
-                            <img style="width: 100%" src="img/K7_4mu.png" alt="QEMSCAN zoning">
-                            <figcaption>Utilizing machine learning to automate petrographic and mineralogical observation from energy dispersive X-ray spectroscopy (EDS) and electron microprobe (EPMA) data.
-                            </figcaption>
-                        </figure>
-                    </div>
-                </div>
-
-                <div style="padding-bottom: 25px;">
-                    <figure>
-                        <img style="width: 100%" src="img/ftir_fitting.png" alt="FTIR Baselines">
-                        <figcaption>Developing <a href="https://github.com/sarahshi/PyIRoGlass" target="_blank">PyIRoGlass</a>, an open-source package that provides a reproducible and documented method for reducing FTIR spectra, with routines for determining concentrations
-                            of H<sub>2</sub>O and CO<sub>2</sub>. </figcaption>
-                    </figure>
-                </div>
-
-                <div class="columns">
-                    <div class="column">
-                        <figure>
-                            <img style="padding-left: 25px; width: 100%" src="img/mis_.png" alt="Olivines">
-                            <figcaption>Probing syn-eruptive dynamics of the Fuego 2018 eruption with diffusion chronometry in olivine and volatiles in melt inclusions. </figcaption>
-                        </figure>
-                    </div>
-                    <div class="column">
-                        <figure>
-                            <img style="width: 100%" src="img/thermometer.png" alt="Thermometry">
-                            <figcaption>Developing new olivine-saturated melt geothermometers with inversions for reducing temperature uncertainties. </figcaption>
+                            <img loading="lazy" decoding="async" width="1467" height="1410" src="img/web/thermometer_py.webp" alt="Comparison of predicted and measured temperatures for olivine-melt thermometers">
+                            <figcaption>Developing new olivine-saturated melt geothermometers with inversions for reducing temperature uncertainties.</figcaption>
                         </figure>
                     </div>
                 </div>
@@ -127,95 +103,77 @@
             <div class="content-wrapper">
                 <div class="marquee">
                     <div>
-                        <span>
-                            <h2>Code</h2>
-                        </span>
-                        <span>
-                            <h2>Code</h2>
-                        </span>
+                        <span><h2>Code</h2></span>
+                        <span aria-hidden="true"><h2>Code</h2></span>
                     </div>
                 </div>
 
-                <div style="padding-top: 0rem; padding-bottom: 0rem; line-height: 1.2;">
-                    <h6> Open, accessible, and reproducible science is the future. I am deeply interested in utilizing statistics and machine learning to develop open-source tools for answering petrological questions. </h6>
-                </div>
+                <p>Open, accessible, and reproducible science is the future. All the tools below are open source and archived with a citable DOI. PyIRoGlass and mineralML also run in your browser, with nothing to install.</p>
 
                 <div class="columns">
                     <div class="column">
                         <figure>
-                            <img style="width: 100%" src="img/PyIRoGlass_logo.png" alt="PyIRoGlass Logo">
-                            <figcaption><a href="https://github.com/sarahshi/PyIRoGlass" target="_blank">PyIRoGlass</a>, a Bayesian MCMC algorithm for fitting baselines to the FTIR spectra of basaltic-andesitic glasses
-                                <br> <a href="https://doi.org/10.30909/vol.07.02.471501" target="_blank">Manuscript</a> / <a href="https://doi.org/10.5281/zenodo.10883628" target="_blank">Code DOI</a> / <a href="https://github.com/sarahshi/PyIRoGlass" target="_blank">GitHub Repository</a>
+                            <a class="img-link" href="https://github.com/sarahshi/PyIRoGlass" target="_blank" aria-label="PyIRoGlass on GitHub"><img loading="lazy" decoding="async" width="1459" height="1459" src="img/web/PyIRoGlass_logo.webp" alt="PyIRoGlass logo"></a>
+                            <figcaption><b>PyIRoGlass</b>, a Bayesian MCMC algorithm for fitting baselines to the FTIR spectra of basaltic-andesitic glasses
+                                <br> <a href="https://doi.org/10.30909/vol.07.02.471501" target="_blank">Manuscript</a> / <a href="https://doi.org/10.5281/zenodo.23050673" target="_blank">Code DOI</a> / <a href="https://github.com/sarahshi/PyIRoGlass" target="_blank">GitHub Repository</a> / <a href="https://pyiroglass.streamlit.app" target="_blank">Web&nbsp;App</a>
                             </figcaption>
                         </figure>
                     </div>
                     <div class="column">
                         <figure>
-                            <img style="width: 100%" src="img/mineralML_logo.png" alt="mineralML Logo">
-                            <figcaption><a href="https://github.com/sarahshi/mineralML" target="_blank">mineralML</a>, a Python package leveraging machine learning for probabilistic mineral classification in analytical data
-                                <br> <a href="https://doi.org/10.31223/X53J2M" target="_blank">Manuscript Preprint</a> / <a href="https://doi.org/10.5281/zenodo.19238977" target="_blank">Code DOI</a> / <a href="https://github.com/sarahshi/mineralML" target="_blank">GitHub Repository</a>
+                            <a class="img-link" href="https://github.com/sarahshi/mineralML" target="_blank" aria-label="mineralML on GitHub"><img loading="lazy" decoding="async" width="1876" height="1876" src="img/web/mineralML_logo.webp" alt="mineralML logo"></a>
+                            <figcaption><b>mineralML</b>, a Python package leveraging machine learning for probabilistic mineral classification in analytical data
+                                <br> <a href="https://doi.org/10.31223/X53J2M" target="_blank">Manuscript Preprint</a> / <a href="https://doi.org/10.60520/IEDA/114751" target="_blank">Dataset DOI</a> / <a href="https://doi.org/10.5281/zenodo.23268742" target="_blank">Code DOI</a> / <a href="https://github.com/sarahshi/mineralML" target="_blank">GitHub Repository</a> / <a href="https://mineralml.streamlit.app" target="_blank">Web&nbsp;App</a>
                             </figcaption>
                         </figure>
                     </div>
                 </div>
 
-
                 <div class="columns">
                     <div class="column">
                         <figure>
-                            <img style="padding-left: 25px; width: 100%" src="img/lak27_example_f.png" alt="GPyEDS">
+                            <a class="img-link" href="https://github.com/norberttoth398/GPyEDS" target="_blank" aria-label="GPyEDS on GitHub"><img loading="lazy" decoding="async" width="1890" height="2001" src="img/web/lak27_example_f.webp" alt="GPyEDS mineral classification of an EDS map"></a>
                             <figcaption>Using Gaussian Process Autoencoders to perform dimensionality reduction for high-throughput mineral classification in EDS maps.
                                 <br> <a href="https://doi.org/10.1029/2025JH000751" target="_blank">Manuscript</a> / <a href="https://doi.org/10.5281/zenodo.15256526" target="_blank">Code DOI</a> / <a href="https://github.com/norberttoth398/GPyEDS" target="_blank">GitHub Repository</a>
                             </figcaption>
-
                         </figure>
                     </div>
-                    <div class="column">
-                    </div>
+                    <div class="column"></div>
                 </div>
-
-
             </div>
         </section>
 
-        <section id="publications" class="full-screen-section publications-bg">
+        <section id="publications" class="publications-bg">
             <div class="content-wrapper">
                 <div class="marquee">
                     <div>
-                        <span>
-                            <h2>Publications</h2>
-                        </span>
-                        <span>
-                            <h2>Publications</h2>
-                        </span>
+                        <span><h2>Publications</h2></span>
+                        <span aria-hidden="true"><h2>Publications</h2></span>
                     </div>
                 </div>
 
-                <div style="padding-top: 0rem; padding-bottom: 0rem; line-height: 1.2;">
-                    <h6>     
-                        [7, in review] <u><b>Shi, S.C.</b></u>, Wieser, P.E., Gordon, C., Toth, N., Gleeson, M., Antoshechkina, P., Lehnert, K. (2026). mineralML: Leveraging Machine Learning for Probabilistic Mineral Classification. <i>Submitted to Geochemistry, Geophysics, Geosystems, preprint on <a class="custom-links" href="https://doi.org/10.31223/X53J2M" target="_blank">Earth ArXiv</a>.</i> <br>
+                <div class="pubs">
+                    <p>[7, in press] <span class="me">Shi, S.C.</span>, Wieser, P.E., Gordon, C., Toth, N., Gleeson, M., Antoshechkina, P., Lehnert, K. (2026). mineralML: Leveraging Machine Learning for Probabilistic Mineral Classification. <i>Geochemistry, Geophysics, Geosystems</i>. Preprint on <a href="https://doi.org/10.31223/X53J2M" target="_blank">EarthArXiv</a>.</p>
 
-                        [6] Tweedy, R.R. <u><b>Shi, S.C.</b></u>, Uno, K.T. (2026). Supervised Machine Learning Approaches to African Plant Chemotaxonomy from <i>n</i>-Alkane Chain Length Abundances. <i><a class="custom-links" href="https://doi.org/10.1016/j.orggeochem.2026.105295" target="_blank">Organic Geochemistry</a></i>, <i>221</i>, 105295. <br>
+                    <p>[6] Tweedy, R.R., <span class="me">Shi, S.C.</span>, Uno, K.T. (2026). Supervised Machine Learning Approaches to African Plant Chemotaxonomy from <i>n</i>-Alkane Chain Length Abundances. <a href="https://doi.org/10.1016/j.orggeochem.2026.105295" target="_blank"><i>Organic Geochemistry</i></a>, <i>221</i>, 105295.</p>
 
-                        [5] Toth, N.*, <u><b>Shi, S.C.*</b></u>, Maclennan, J., Tung, P.Y. (2025). EDS Analysis for Petrology: a Probabilistic Framework with GPyEDS. <i><a class="custom-links" href="https://doi.org/10.1029/2025JH000751" target="_blank">JGR: Machine Learning and Computation</a></i>, <i>2</i>(4), e2025JH000751. [* demarcates co-lead authors]. <br>
-                        
-                        [4] Wieser, P.E., <u><b>Shi, S.C.</b></u>, Gleeson, M., Rangel, B., DeVitre, C., Bearden, A., Lynn, K., Trusdell, F., Camille-Caumon, M. (2025). Fluid inclusion constraints on the geometry of the magmatic plumbing system beneath Mauna Loa: Part 1: Lavas and Tephras. <i><a class="custom-links" href="https://doi.org/10.1007/s00445-025-01874-5" target="_blank">Bulletin of Volcanology</a></i>, <i>87</i>(10), 1-24.<br>
-                        
-                        [3] Gleeson, M., Wieser, P., DeVitre, C., <u><b>Shi, S.C.</b></u>, Millet, M.-A., Muir, D., Stock, M., Lissenberg, J. (2025). Persistent high-pressure storage beneath a near-ridge ocean island volcano (Isla Floraena, Galapagos). <i><a class="custom-links" href="https://doi.org/10.1093/petrology/egaf031" target="_blank">Journal of Petrology</a></i>, <i>66</i>(5), e202egaf0315JH000751. <br>
-                        
-                        [2] Moussallam, Y., Towbin, W.H., Plank, T.A., Bureau, H., Khodja, H., Guan, Y., Ma, C., Baker, M.B., Stolper, E.M., Naab, F.U., Monteleone, B.D., Gaetani, G.A., Shimizu, K., Ushikubo, T., Lee, H., Ding, S., <u><b>Shi, S.C.</b></u>, Rose-Koga, E.F. (2024). ND70 series basaltic glass reference materials for volatile elements (H<sub>2</sub>O, CO<sub>2</sub>, S, Cl, F) analysis and the C ionisation efficiency suppression effect of water in silicate glasses in SIMS analysis. <i><a class="custom-links" href="https://doi.org/10.1111/ggr.12572" target="_blank">Geostandards and Geoanalytical Research</a></i>, <i>48</i>(3), 637-660. <br>
+                    <p>[5] Toth, N.*, <span class="me">Shi, S.C.*</span>, Maclennan, J., Tung, P.Y. (2025). EDS Analysis for Petrology: a Probabilistic Framework with GPyEDS. <a href="https://doi.org/10.1029/2025JH000751" target="_blank"><i>JGR: Machine Learning and Computation</i></a>, <i>2</i>(4), e2025JH000751. [* demarcates co-lead authors]</p>
 
-                        [1] <u><b>Shi, S.C.</b></u>, Towbin, W.H., Plank, T.A., Barth, A.C., Rasmussen, D., Moussallam, Y., Lee, H., Menke, W. (2024). <a class="custom-links" href="https://github.com/sarahshi/PyIRoGlass" target="_blank">PyIRoGlass</a>: An Open-Source, Bayesian MCMC Algorithm for Fitting Baselines to FTIR Spectra of Basaltic-Andesitic Glasses. <i><a class="custom-links" href="https://doi.org/10.30909/vol.07.02.471501" target="_blank">Volcanica</a></i>, <i>7</i>(2), 471-501.<br> <br> 
+                    <p>[4] Wieser, P.E., <span class="me">Shi, S.C.</span>, Gleeson, M., Rangel, B., DeVitre, C., Bearden, A., Lynn, K., Trusdell, F., Caumon, M.-C. (2025). Fluid inclusion constraints on the geometry of the magmatic plumbing system beneath Mauna Loa: Part 1: Lavas and Tephras. <a href="https://doi.org/10.1007/s00445-025-01874-5" target="_blank"><i>Bulletin of Volcanology</i></a>, <i>87</i>(10), 1–24.</p>
 
-                    </h6>
+                    <p>[3] Gleeson, M., Wieser, P., DeVitre, C., <span class="me">Shi, S.C.</span>, Millet, M.-A., Muir, D., Stock, M., Lissenberg, J. (2025). Persistent high-pressure storage beneath a near-ridge ocean island volcano (Isla Floreana, Galapagos). <a href="https://doi.org/10.1093/petrology/egaf031" target="_blank"><i>Journal of Petrology</i></a>, <i>66</i>(5), egaf031.</p>
+
+                    <p>[2] Moussallam, Y., Towbin, W.H., Plank, T.A., Bureau, H., Khodja, H., Guan, Y., Ma, C., Baker, M.B., Stolper, E.M., Naab, F.U., Monteleone, B.D., Gaetani, G.A., Shimizu, K., Ushikubo, T., Lee, H., Ding, S., <span class="me">Shi, S.C.</span>, Rose-Koga, E.F. (2024). ND70 series basaltic glass reference materials for volatile elements (H<sub>2</sub>O, CO<sub>2</sub>, S, Cl, F) analysis and the C ionisation efficiency suppression effect of water in silicate glasses in SIMS analysis. <a href="https://doi.org/10.1111/ggr.12572" target="_blank"><i>Geostandards and Geoanalytical Research</i></a>, <i>48</i>(3), 637–660.</p>
+
+                    <p>[1] <span class="me">Shi, S.C.</span>, Towbin, W.H., Plank, T.A., Barth, A.C., Rasmussen, D., Moussallam, Y., Lee, H., Menke, W. (2024). <a href="https://github.com/sarahshi/PyIRoGlass" target="_blank">PyIRoGlass</a>: An Open-Source, Bayesian MCMC Algorithm for Fitting Baselines to FTIR Spectra of Basaltic-Andesitic Glasses. <a href="https://doi.org/10.30909/vol.07.02.471501" target="_blank"><i>Volcanica</i></a>, <i>7</i>(2), 471–501.</p>
                 </div>
 
-                <div class="marquee">
+                <!-- <div class="marquee">
                     <div>
                         <span>
                             <h2>Conferences</h2>
                         </span>
-                        <span>
+                        <span aria-hidden="true">
                             <h2>Conferences</h2>
                         </span>
                     </div>
@@ -240,9 +198,9 @@
 
                     [20] <u><b>Shi, S.C.</b></u>, Wieser, P.E., Gleeson, M.L.M., Mutch, E.J.F., Lee, W.J.D., Plank, T., Lynn, K.J., Ruth, D.C.S., Mourey, A., Towbin, W.H., Martin, C., Moore, L.R., Rezeau, H., Kennedy, S.A., Tepley, F., Petrone, C.M., von der Handt, A., Probe the Probe, Test the Clock: A Round Robin Assessment of EPMA Variability and Olivine Diffusion Timescales, VolCali 2026 (<i>Talk</i>). <br>
 
-                    [19] <u><b>Shi, S.C.</b></u>, Wieser, P., Gordon, C., Toth, N., Antoshechkina, P., Gleeson, M.L.M., Lehnert, K., mineralML: Leveraging Mineral Learning for Probabilistic Mineral Classification in Ore Systems, Gordon Conference on the Geochemistry of Mineral Deposits (<i>Poster</i>).
+                    [19] <u><b>Shi, S.C.</b></u>, Wieser, P., Gordon, C., Toth, N., Antoshechkina, P., Gleeson, M.L.M., Lehnert, K., mineralML: Leveraging Machine Learning for Probabilistic Mineral Classification in Ore Systems, Gordon Conference on the Geochemistry of Mineral Deposits (<i>Poster</i>). <br>
 
-                    [18] <u><b>Shi, S.C.</b></u> Minerals, Models, and Uncertainty: An Open-Source Machine Learning Approach to Building Certainty in Ore Characterization, Responsible Raw Materials Conference: Creating Certainty in a World of Change (<i>Invited Talk</i>).
+                    [18] <u><b>Shi, S.C.</b></u> Minerals, Models, and Uncertainty: An Open-Source Machine Learning Approach to Building Certainty in Ore Characterization, Responsible Raw Materials Conference: Creating Certainty in a World of Change (<i>Invited Talk</i>). <br>
 
                     [17] Wieser, P.E., <u><b>Shi, S.C.</b></u>, Gleeson, M., Bawankule, N., Ruth, D.C.S., Lynn, K.J., Downs, D., Martin, C.A., Kuehn, S.C., Moore, L., Energy Dispersive Spectroscopy (EDS) as a quantitative analytical tool for petrologic studies, GSA 2025 (<i>Talk</i>). <br>
 
@@ -279,75 +237,50 @@
                     [1] <u><b>Shi, S.C.</b></u>, Cerling, T.E., Uno, K.T., Resolving taxonomy with <i>n</i>-alkane molecular distributions of East African plants, Columbia University Chandler Society Research Symposium (<i>Invited Talk</i>). <br> <br> <br> 
 
                     </h6>
-                </div>
+                </div> -->
             </div>
         </section>
 
-        <section id="teaching" style="min-height: fit-content" class="teaching-bg">
+        <section id="teaching" class="teaching-bg">
             <div class="content-wrapper">
                 <div class="marquee">
                     <div>
-                        <span>
-                            <h2>Teaching</h2>
-                        </span>
-                        <span>
-                            <h2>Teaching</h2>
-                        </span>
+                        <span><h2>Teaching</h2></span>
+                        <span aria-hidden="true"><h2>Teaching</h2></span>
                     </div>
                 </div>
 
-                <div style="padding-top: 0rem; padding-bottom: 1rem; line-height: 1.2;">
-                    <h6>
-                        I developed a suite of Jupyter notebooks designed to teach computational basics, statistical thinking, machine learning, and petrology. 
-                        These materials support the educational mission of the 
-                        <a class="custom-links" href="https://www.iedadata.org/" target="_blank">IEDA2</a> data infrastructure, funded by NSF through a cooperative agreement. All notebooks are available on my <a class="custom-links" href="https://github.com/sarahshi/earthchem-teaching" target="_blank">earthchem-teaching</a> GitHub repository.
-                    </h6>
+                <p>At Berkeley, I was a Graduate Student Instructor for EPS 100B (Genesis and Interpretation of Rocks) and received an Outstanding Graduate Student Instructor Award in 2026. I mentor undergraduate and master’s researchers, including students whose projects have resulted in AGU posters, and I mentor STEM graduate students through STEM*FYI.</p>
+
+                <p>I developed a suite of Jupyter notebooks designed to teach computational basics, statistical thinking, machine learning, and petrology. These materials support the educational mission of the <a href="https://www.iedadata.org/" target="_blank">IEDA2</a> data infrastructure, funded by NSF through a cooperative agreement. All notebooks are available on my <a href="https://github.com/sarahshi/earthchem-teaching" target="_blank">earthchem-teaching</a> GitHub repository.</p>
+
+                <div class="notebooks">
+                    <div class="notebook">
+                        <h4 class="notebook__title"><a class="notebook__primary" href="https://colab.research.google.com/github/sarahshi/earthchem-teaching/blob/main/python_fundamentals.ipynb" target="_blank"><b>python_fundamentals</b></a></h4>
+                        <p>Introduces students to the Python programming language. It covers core topics including basic syntax, numerical operations with NumPy, data manipulation with pandas, and visualization using matplotlib.</p>
+                        <div class="notebook__badge">
+                            <a href="https://colab.research.google.com/github/sarahshi/earthchem-teaching/blob/main/python_fundamentals.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open python_fundamentals in Colab" width="117" height="20"></a>
+                        </div>
+                    </div>
+
+                    <div class="notebook">
+                        <h4 class="notebook__title"><a class="notebook__primary" href="https://colab.research.google.com/github/sarahshi/earthchem-teaching/blob/main/SERC_MORB_colab.ipynb" target="_blank"><b>SERC_MORB_colab</b></a></h4>
+                        <p>Developed for and taught in the <i>Earth's Environmental Systems: Solid Earth</i> course at Columbia University. It guides students through the analysis of mid-ocean ridge basalt (MORB) data, highlighting trends in mantle melting, crustal thickness, and seismic velocities.</p>
+                        <div class="notebook__badge">
+                            <a href="https://colab.research.google.com/github/sarahshi/earthchem-teaching/blob/main/SERC_MORB_colab.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open SERC_MORB_colab in Colab" width="117" height="20"></a>
+                        </div>
+                    </div>
+
+                    <div class="notebook">
+                        <h4 class="notebook__title"><a class="notebook__primary" href="https://colab.research.google.com/github/sarahshi/earthchem-teaching/blob/main/mineralML_colab.ipynb" target="_blank"><b>mineralML_colab</b></a></h4>
+                        <p>Developed for and taught in the <i>Goldschmidt 2023 Conference Workshop - Open Data in Geochemistry</i> and the <i>NFDI4Earth Lecture Series</i>. It provides tools for visualizing petrologic mineral data and applying machine learning to mineral classification.</p>
+                        <div class="notebook__badge">
+                            <a href="https://colab.research.google.com/github/sarahshi/earthchem-teaching/blob/main/mineralML_colab.ipynb" target="_blank"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open mineralML_colab in Colab" width="117" height="20"></a>
+                        </div>
+                    </div>
                 </div>
-
-                <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between;">
-                    <div style="flex: 1 1 300px; border: 0.3px solid #ddd; border-radius: 2px; padding: 10px; box-shadow: 1px 1px 3px rgba(0,0,0,0.1);">
-                        <h4 style="text-align: center;"><b>python_fundamentals</b></h4>
-                        <h6>
-                        The <b>python_fundamentals</b> notebook introduces students to the Python programming language. It covers core topics including basic syntax, numerical operations with NumPy, data manipulation with pandas, and visualization using matplotlib.
-                      </h6>
-                        <div style="text-align: center; margin-top: 10px;">
-                            <a href="https://colab.research.google.com/github/sarahshi/earthchem-teaching/blob/main/python_fundamentals.ipynb" target="_blank">
-                                <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
-                            </a>
-                        </div>
-                    </div>
-
-                    <div style="flex: 1 1 300px; border: 0.3px solid #ddd; border-radius: 2px; padding: 10px; box-shadow: 1px 1px 3px rgba(0,0,0,0.1);">
-                        <h4 style="text-align: center;"><b>SERC_MORB_colab</b></h4>
-                        <h6>
-                        The <b>SERC_MORB_colab</b> notebook was developed for and taught in the <i>Earth's Environmental Systems: Solid Earth</i> course at Columbia University. It guides students through the analysis of mid-ocean ridge basalt (MORB) data, highlighting trends in mantle melting, crustal thickness, and seismic velocities.
-                      </h6>
-                        <div style="text-align: center; margin-top: 10px;">
-                            <a href="https://colab.research.google.com/github/sarahshi/earthchem-teaching/blob/main/SERC_MORB_colab.ipynb" target="_blank">
-                                <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
-                            </a>
-                        </div>
-                    </div>
-
-                    <div style="flex: 1 1 300px; border: 0.3px solid #ddd; border-radius: 2px; padding: 10px; box-shadow: 1px 1px 3px rgba(0,0,0,0.1);">
-                        <h4 style="text-align: center;"><b>mineralML_colab</b></h4>
-                        <h6>
-                        The <b>mineralML_colab</b> notebook was developed for the <i>Goldschmidt 2023 Conference Workshop - Open Data in Geochemistry</i> and the <i>NFDI4Earth Lecture Series</i>. It provides tools for visualizing petrologic mineral data and applying machine learning to mineral classification.
-                      </h6>
-                        <div style="text-align: center; margin-top: 10px;">
-                            <a href="https://colab.research.google.com/github/sarahshi/earthchem-teaching/blob/main/MINML_colab.ipynb" target="_blank">
-                                <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab">
-                            </a>
-                        </div>
-                    </div>
-
-                </div>
-                <br>
-                <br>
-                <br>
             </div>
         </section>
-
 
         <section id="field" class="full-screen-section field-bg">
             <div class="content-wrapper">
@@ -356,7 +289,7 @@
                         <span>
                             <h2>Field</h2>
                         </span>
-                        <span>
+                        <span aria-hidden="true">
                             <h2>Field</h2>
                         </span>
                     </div>
@@ -365,166 +298,179 @@
                 <div class="columns_photo">
                     <div class="column_photo">
                         <figure class="grid-figure-left">
-                            <img src="img/IMG_9621.jpg" alt="" loading="lazy" decoding="async">
+                            <img width="2000" height="1333" src="img/web/orbicular_1.jpg" alt="Field photo, Sierra Nevada Batholith: orbicular rock with concentric orbicules beside a rock hammer" loading="lazy" decoding="async">
                         </figure>
                     </div>
                     <div class="column_photo">
                         <figure>
-                            <img src="img/IMG_9526.jpg" alt="" loading="lazy" decoding="async">
+                            <img width="2000" height="1333" src="img/web/orbicular_2.jpg" alt="Field photo, Sierra Nevada Batholith: outcrop full of orbicules under a blue sky" loading="lazy" decoding="async">
+                        </figure>
+                    </div>
+                </div>
+                <p class="field-caption">Sierra Nevada Batholith, California</p>
+
+                <div class="columns_photo">
+                    <div class="column_photo">
+                        <figure class="grid-figure-left">
+                            <img width="2000" height="1333" src="img/web/IMG_9621.jpg" alt="Field photo, Medicine Lake" loading="lazy" decoding="async">
+                        </figure>
+                    </div>
+                    <div class="column_photo">
+                        <figure>
+                            <img width="2000" height="1333" src="img/web/IMG_9526.jpg" alt="Field photo, Medicine Lake" loading="lazy" decoding="async">
                         </figure>
                     </div>
                 </div>
                 <div class="columns_photo">
                     <div class="column_photo">
                         <figure class="grid-figure-left">
-                            <img src="img/IMG_9514.jpg" alt="" loading="lazy" decoding="async">
+                            <img width="2000" height="1333" src="img/web/IMG_9514.jpg" alt="Field photo, Medicine Lake" loading="lazy" decoding="async">
                         </figure>
                     </div>
                     <div class="column_photo">
                         <figure>
-                            <img src="img/IMG_9607_.jpg" alt="" loading="lazy" decoding="async">
+                            <img width="2000" height="1333" src="img/web/IMG_9607.jpg" alt="Field photo, Medicine Lake" loading="lazy" decoding="async">
                         </figure>
                     </div>
                 </div>
-                <h6 style="text-align: center">Medicine Lake </h6>
+                <p class="field-caption">Medicine Lake, California</p>
 
 
                 <div class="columns_photo">
                     <div class="column_photo">
                         <figure class="grid-figure-left">
-                            <img src="img/DSC09555.jpg" alt="" loading="lazy" decoding="async">
+                            <img width="2000" height="1333" src="img/web/DSC09555.jpg" alt="Field photo, Death Valley and Southwest US" loading="lazy" decoding="async">
                         </figure>
                     </div>
                     <div class="column_photo">
                         <figure>
-                            <img src="img/DSC09648.jpg" alt="" loading="lazy" decoding="async">
-                        </figure>
-                    </div>
-                </div>
-                <div class="columns_photo">
-                    <div class="column_photo">
-                        <figure class="grid-figure-left">
-                            <img src="img/DSC09772.jpg" alt="" loading="lazy" decoding="async">
-                        </figure>
-                    </div>
-                    <div class="column_photo">
-                        <figure>
-                            <img src="img/DSC00156.JPG" alt="" loading="lazy" decoding="async">
-                        </figure>
-                    </div>
-                </div>
-                <h6 style="text-align: center">Death Valley and Southwest US </h6>
-
-
-                <div class="columns_photo">
-                    <div class="column_photo">
-                        <figure class="grid-figure-left">
-                            <img src="img/DSC08546.jpg" alt="" loading="lazy" decoding="async">
-                        </figure>
-                    </div>
-                    <div class="column_photo">
-                        <figure>
-                            <img src="img/DSC08649.jpg" alt="" loading="lazy" decoding="async">
+                            <img width="2000" height="1333" src="img/web/DSC09648.jpg" alt="Field photo, Death Valley and Southwest US" loading="lazy" decoding="async">
                         </figure>
                     </div>
                 </div>
                 <div class="columns_photo">
                     <div class="column_photo">
                         <figure class="grid-figure-left">
-                            <img src="img/DSC08638.jpg" alt="" loading="lazy" decoding="async">
+                            <img width="2000" height="1333" src="img/web/DSC09772.jpg" alt="Field photo, Death Valley and Southwest US" loading="lazy" decoding="async">
                         </figure>
                     </div>
                     <div class="column_photo">
                         <figure>
-                            <img src="img/DSC08759.jpg" alt="" loading="lazy" decoding="async">
+                            <img width="2000" height="1333" src="img/web/DSC00156.jpg" alt="Field photo, Death Valley and Southwest US" loading="lazy" decoding="async">
                         </figure>
                     </div>
                 </div>
-                <h6 style="text-align: center">Poás Volcano, Costa Rica </h6>
+                <p class="field-caption">Death Valley and Southwest US</p>
 
 
                 <div class="columns_photo">
                     <div class="column_photo">
                         <figure class="grid-figure-left">
-                            <img src="img/P1440684.jpg" alt="" loading="lazy" decoding="async">
+                            <img width="2000" height="1333" src="img/web/DSC08546.jpg" alt="Field photo, Poás Volcano, Costa Rica" loading="lazy" decoding="async">
                         </figure>
                     </div>
                     <div class="column_photo">
                         <figure>
-                            <img src="img/P1440829.jpg" alt="" loading="lazy" decoding="async">
-                        </figure>
-                    </div>
-                </div>
-                <div class="columns_photo">
-                    <div class="column_photo">
-                        <figure class="grid-figure-left">
-                            <img src="img/P1440768.jpg" alt="" loading="lazy" decoding="async">
-                        </figure>
-                    </div>
-                    <div class="column_photo">
-                        <figure>
-                            <img src="img/DSC05540.jpg" alt="" loading="lazy" decoding="async">
-                        </figure>
-                    </div>
-                </div>
-                <h6 style="text-align: center">Highlands, Iceland </h6>
-
-
-                <div class="columns_photo">
-                    <div class="column_photo">
-                        <figure class="grid-figure-left">
-                            <img src="img/DSC02920.jpg" alt="" loading="lazy" decoding="async">
-                        </figure>
-                    </div>
-                    <div class="column_photo">
-                        <figure>
-                            <img src="img/DSC02930.jpg" alt="" loading="lazy" decoding="async">
+                            <img width="2000" height="1333" src="img/web/DSC08649.jpg" alt="Field photo, Poás Volcano, Costa Rica" loading="lazy" decoding="async">
                         </figure>
                     </div>
                 </div>
                 <div class="columns_photo">
                     <div class="column_photo">
                         <figure class="grid-figure-left">
-                            <img src="img/DSC02355.jpg" alt="" loading="lazy" decoding="async">
+                            <img width="2000" height="1333" src="img/web/DSC08638.jpg" alt="Field photo, Poás Volcano, Costa Rica" loading="lazy" decoding="async">
                         </figure>
                     </div>
                     <div class="column_photo">
                         <figure>
-                            <img src="img/DSC02492.jpg" alt="" loading="lazy" decoding="async">
+                            <img width="2000" height="1333" src="img/web/DSC08759.jpg" alt="Field photo, Poás Volcano, Costa Rica" loading="lazy" decoding="async">
                         </figure>
                     </div>
                 </div>
-                <h6 style="text-align: center">Aberdare National Park, Kenya </h6>
+                <p class="field-caption">Poás Volcano, Costa Rica</p>
+
+
+                <div class="columns_photo">
+                    <div class="column_photo">
+                        <figure class="grid-figure-left">
+                            <img width="2000" height="1334" src="img/web/P1440684.jpg" alt="Field photo, Highlands, Iceland" loading="lazy" decoding="async">
+                        </figure>
+                    </div>
+                    <div class="column_photo">
+                        <figure>
+                            <img width="2000" height="1334" src="img/web/P1440829.jpg" alt="Field photo, Highlands, Iceland" loading="lazy" decoding="async">
+                        </figure>
+                    </div>
+                </div>
+                <div class="columns_photo">
+                    <div class="column_photo">
+                        <figure class="grid-figure-left">
+                            <img width="2000" height="1334" src="img/web/P1440768.jpg" alt="Field photo, Highlands, Iceland" loading="lazy" decoding="async">
+                        </figure>
+                    </div>
+                    <div class="column_photo">
+                        <figure>
+                            <img width="2000" height="1333" src="img/web/DSC05540.jpg" alt="Field photo, Highlands, Iceland" loading="lazy" decoding="async">
+                        </figure>
+                    </div>
+                </div>
+                <p class="field-caption">Highlands, Iceland</p>
+
+
+                <div class="columns_photo">
+                    <div class="column_photo">
+                        <figure class="grid-figure-left">
+                            <img width="2000" height="1333" src="img/web/DSC02920.jpg" alt="Field photo, Aberdare National Park, Kenya" loading="lazy" decoding="async">
+                        </figure>
+                    </div>
+                    <div class="column_photo">
+                        <figure>
+                            <img width="2000" height="1333" src="img/web/DSC02930.jpg" alt="Field photo, Aberdare National Park, Kenya" loading="lazy" decoding="async">
+                        </figure>
+                    </div>
+                </div>
+                <div class="columns_photo">
+                    <div class="column_photo">
+                        <figure class="grid-figure-left">
+                            <img width="2000" height="1333" src="img/web/DSC02355.jpg" alt="Field photo, Aberdare National Park, Kenya" loading="lazy" decoding="async">
+                        </figure>
+                    </div>
+                    <div class="column_photo">
+                        <figure>
+                            <img width="2000" height="1333" src="img/web/DSC02492.jpg" alt="Field photo, Aberdare National Park, Kenya" loading="lazy" decoding="async">
+                        </figure>
+                    </div>
+                </div>
+                <p class="field-caption">Aberdare National Park, Kenya</p>
 
 
 
                 <div class="columns_photo">
                     <div class="column_photo">
                         <figure class="grid-figure-left">
-                            <img src="img/DSC00011.jpg" alt="" loading="lazy" decoding="async">
+                            <img width="2000" height="1333" src="img/web/DSC00011.jpg" alt="Field photo, Cornwall (ESB Field Geology), UK" loading="lazy" decoding="async">
                         </figure>
                     </div>
                     <div class="column_photo">
                         <figure>
-                            <img src="img/DSC00046.jpg" alt="" loading="lazy" decoding="async">
+                            <img width="2000" height="1333" src="img/web/DSC00046.jpg" alt="Field photo, Cornwall (ESB Field Geology), UK" loading="lazy" decoding="async">
                         </figure>
                     </div>
                 </div>
                 <div class="columns_photo">
                     <div class="column_photo">
                         <figure class="grid-figure-left">
-                            <img src="img/DSC00141.jpg" alt="" loading="lazy" decoding="async">
+                            <img width="2000" height="1333" src="img/web/DSC00141.jpg" alt="Field photo, Cornwall (ESB Field Geology), UK" loading="lazy" decoding="async">
                         </figure>
                     </div>
                     <div class="column_photo">
                         <figure>
-                            <img src="img/DSC00110.jpg" alt="" loading="lazy" decoding="async">
+                            <img width="2000" height="1333" src="img/web/DSC00110.jpg" alt="Field photo, Cornwall (ESB Field Geology), UK" loading="lazy" decoding="async">
                         </figure>
                     </div>
                 </div>
-                <h6 style="text-align: center">Cornwall (ESB Field Geology), UK </h6>
-                <br>
-            </div>
+                <p class="field-caption">Cornwall (ESB Field Geology), UK</p>
+                            </div>
         </section>
     </main>
 </body>

@@ -1,4 +1,4 @@
-/* Add fonts from fonts directory */
+/* Site styles. Previous version: old/style.css */
 
 @font-face {
     font-family: 'Helvetica Neue';
@@ -10,168 +10,412 @@
 @font-face {
     font-family: 'Helvetica Neue';
     src: url('./fonts/HelveticaNeue-Regular.otf');
-    font-weight: normal; /* Normal weight */
+    font-weight: normal;
     font-style: normal;
 }
 
 @font-face {
     font-family: 'Helvetica Neue';
     src: url('./fonts/HelveticaNeue-RegularItalic.otf');
-    font-weight: normal; /* Normal weight for italic */
+    font-weight: normal;
+    font-style: italic;
+}
+
+/* No Light Italic file here, so borrow the one every Mac/iPhone has installed.
+ * Elsewhere this face fails and italics fall back to Regular Italic above. */
+@font-face {
+    font-family: 'Helvetica Neue';
+    src: local('HelveticaNeue-LightItalic'), local('Helvetica Neue Light Italic');
+    font-weight: 300;
     font-style: italic;
 }
 
 @font-face {
     font-family: 'Helvetica Neue';
     src: url('./fonts/HelveticaNeue-Regular.otf');
-    font-weight: bold; /* or 700 */
+    font-weight: bold;
     font-style: normal;
-  }  
-
-html, body, div, span, applet, object, iframe,
-h1, h2, h3, h4, h5, h6, p, blockquote, pre,
-a, abbr, acronym, address, big, cite, code,
-del, dfn, em, img, ins, kbd, q, s, samp,
-small, strike, strong, sub, sup, tt, var,
-b, u, i, center,
-dl, dt, dd, ol, ul, li,
-fieldset, form, label, legend,
-table, caption, tbody, tfoot, thead, tr, th, td,
-article, aside, canvas, details, embed,
-figure, figcaption, footer, header, hgroup,
-menu, nav, output, ruby, section, summary,
-time, mark, audio, video {
-    margin: 0;
-    padding: 0;
-    border: 0;
-    font-size: 100%;
-    font: inherit;
-    vertical-align: baseline;
 }
 
-html{
-    font-size: 68.48%;
-    scroll-behavior: smooth;
-}
-
-* {
+*,
+*::before,
+*::after {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+html {
+    font-size: 68.48%;
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: 'Helvetica Neue', Arial, sans-serif;
-    font-weight: 300; /* This will apply the light weight */
+    font-weight: 300;
     line-height: 1.6;
-    color: rgba(0, 0, 0, 0.85);
+    color: #111;
+    -webkit-text-stroke-width: 0.25px; /* a touch heavier than Light; there is no file between Light and Regular */
+    background: #fff;
 }
 
-body, html {
-    margin: 0;
-    padding: 0;
-    font-family: "Helvetica Neue", Arial, sans-serif;
-    font-weight: 300; /* This will apply the light weight */
+b { font-weight: 400; } /* Regular reads as bold against the Light body */
+i { font-style: italic; }
+sub { font-size: smaller; vertical-align: sub; line-height: 0; }
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
 }
 
-b {
-    font-family: 'Helvetica Neue', Arial, sans-serif;
-    font-weight: bold; /* This will use the bold font defined in @font-face */
-}
+ul { list-style: none; }
 
-i {
-    font-family: 'Helvetica Neue', Arial, sans-serif;
-    font-style: italic; /* This will use the italic font defined in @font-face */
-}
+/* ---- Type ---- */
 
-sub {
-    font-family: 'Helvetica Neue'; /* If you want to apply Helvetica Neue to subscript */
-    font-size: smaller; /* Makes the font size smaller than the surrounding text */
-    vertical-align: sub; /* Aligns the text to subscript position */
-}
-
-/* Add styles for header, main, and footer */
-header {
-    padding: 0;
-    background: #f4f4f4;
-    text-align: center;
-}
-
-main {
-    padding: 0px;
-}
-
-footer {
-    padding: 0;
-    background: #f4f4f4;
-    text-align: center;
-}
-
+/* Type scale, phone → wide desktop. Sizes follow screen width (vw), not the
+ * shorter side (vmin), so a short laptop window doesn't shrink the text.
+ *   name 38 → 62px · section titles 29 → 48px · contact line 21 → 30px
+ *   body 16 → 21px · notebook titles 18 → 22px · captions 15 → 18px
+ */
 h1 {
-	font-style: normal;
-	font-weight: 400;
-	padding: 0;
-	margin: 0;
-	font-size: clamp(2.5rem, 6vmin, 6rem);
-	line-height: 0.9;
-	color: rgba(0, 0, 0, 0.85);
-	}
+    font-weight: 400;
+    font-size: clamp(38px, 29px + 2.2vw, 62px);
+    line-height: 1;
+    margin-bottom: 0.6rem;
+}
 
 h2 {
-	font-style: normal;
-	font-weight: 300;
-	padding: 0;
-	margin: 0;
-	color: rgba(0, 0, 0, 0.85);
-	font-size: clamp(2rem, 4.5vmin, 3.5rem);
-	line-height: 1.4;
+    font-weight: 300;
+    font-size: clamp(29px, 23px + 1.7vw, 48px);
+    line-height: 1.4;
     margin-bottom: 10px;
 }
 
 h3 {
-	font-style: normal;
-	font-weight: 300;
-	padding: 0;
-	margin: 0;
-	color: rgba(0, 0, 0, 0.85);
-	font-size: clamp(1.75rem, 4vmin, 3rem);
-	line-height: 1.4;
-    margin-bottom: 10px;
+    font-weight: 300;
+    font-size: clamp(21px, 18px + 0.85vw, 30px);
+    line-height: 1.4;
+    margin-bottom: 14px;
 }
 
 h4 {
-	font-size: clamp(1.5rem, 3.5vmin, 2.5rem);
+    font-size: clamp(18px, 16px + 0.35vw, 22px);
     font-weight: 300;
     margin-bottom: 10px;
-}
-
-h5 {
-	font-size: clamp(1.25rem, 3vmin, 2rem);
-    font-weight: 300;
-    margin-bottom: 10px;
-}
-
-h6 {
-    font-size: clamp(1.1rem, 2.5vmin, 2rem);
-    font-weight: 300;
-    padding-bottom: 10px;
 }
 
 p {
-    font-size: clamp(1rem, 2vmin, 1.2rem);
-    font-weight: 300;
-    margin-bottom: 10px;
+    font-size: clamp(16px, 14px + 0.45vw, 21px);
+    line-height: 1.45;
+    margin-bottom: 1em;
 }
 
-.site-menu{
-    right: 1.7rem; 
-    top: 0;
+figcaption,
+.field-caption,
+.notebook p {
+    font-size: clamp(15px, 13px + 0.35vw, 18px);
+    line-height: 1.45;
+}
+
+figcaption {
+    text-align: center;
+    margin-top: 0.8rem;
+}
+
+/* ---- Links ----
+ * Deep green clears 4.5:1 on every section except the research blue, where
+ * only near-black passes, so links there are navy. (Old #45a15c was 1.0–2.3:1.)
+ */
+a {
+    color: #17552a;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+    text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+}
+
+.research-bg a {
+    color: #0b1f4d;
+}
+
+a:hover {
+    text-decoration-color: currentColor;
+}
+
+a:focus-visible {
+    outline: 2px solid rgba(0, 0, 0, 0.7);
+    outline-offset: 3px;
+}
+
+/* ---- Sections ---- */
+
+section {
+    scroll-margin-top: 4rem; /* keep anchors clear of the floating nav */
+}
+
+.full-screen-section {
+    min-height: 100vh;
+    position: relative;
+}
+
+.content-wrapper {
+    padding: 0 30px 3rem;
+}
+
+.home-text {
+    padding: 3rem 1.4rem 0;
+}
+
+.home-bg {
+    background: url('img/web/IMG_9757.jpg') center / cover no-repeat;
+}
+
+.research-bg     { background-color: #4A8FE7; }
+.code-bg         { background-color: #A6D59F; }
+.publications-bg { background-color: #F3D85C; }
+.teaching-bg     { background-color: #D3C9FF; }
+.field-bg        { background-color: #FFD6D6; }
+
+/* ---- Marquee headings ---- */
+
+.marquee {
+    min-height: 10rem;
+    overflow: hidden;
+    position: relative;
+}
+
+.marquee div {
+    position: absolute;
+    width: 200%;
+    animation: marquee 20s linear infinite;
+}
+
+.marquee span {
+    float: left;
+    width: 50%;
+    margin: 20px 0;
+}
+
+@keyframes marquee {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+}
+
+/* ---- Figures ---- */
+
+figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.columns,
+.columns_photo {
+    display: flex;
+}
+
+.column,
+.column_photo {
+    flex: 1;
+    display: flex;
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.column img {
+    width: 100%;
+    max-height: 650px;
+    object-fit: contain;
+}
+
+.column_photo img {
+    width: 100%;
+}
+
+/* Same side inset as .column, so full-width and two-column figures line up. */
+.figure-wide {
+    padding: 20px;
+}
+
+.field-caption {
+    text-align: center;
+}
+
+@media (max-width: 1000px) {
+    .columns,
+    .columns_photo {
+        flex-direction: column;
+    }
+
+    .column:empty {
+        display: none;
+    }
+}
+
+/* ---- Publications ---- */
+
+.pubs {
+    padding-bottom: 2rem;
+}
+
+.pubs p {
+    margin-bottom: 0.9em;
+}
+
+.me {
+    white-space: nowrap;
+    font-weight: 400;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+}
+
+/* ---- Teaching: notebook panels ---- */
+
+.notebooks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-top: 1rem;
+}
+
+.notebook {
+    position: relative;
+    flex: 1 1 300px;
+    display: flex;
+    flex-direction: column;
+    padding: 1.6rem;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.notebook:hover,
+.notebook:focus-within {
+    transform: translateY(-2px);
+    box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.16);
+}
+
+.notebook__title {
+    text-align: center;
+}
+
+/* The title link covers the panel, so the whole panel opens the notebook. */
+.notebook__primary {
+    color: inherit;
+    text-decoration: none;
+}
+
+.notebook__primary::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
+/* The badge keeps its own hit area above the stretched link. */
+.notebook__badge {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    margin-top: auto;
+}
+
+/* ---- Linked images (code section) ---- */
+
+.img-link {
+    display: block;
+    width: 100%;
+    transition: transform 0.18s ease, opacity 0.18s ease;
+}
+
+.img-link:hover,
+.img-link:focus-visible {
+    transform: translateY(-2px);
+    opacity: 0.88;
+}
+
+/* ---- Persistent site header ----
+ * The nav floats at the right and fades out to the left, into the colour of
+ * the section behind it. scripts.js sets --header-tint and data-visible.
+ */
+
+.site-header {
     position: fixed;
-    z-index: 2;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: flex-end;
+    pointer-events: none;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
+}
+
+.site-header[data-visible="true"] {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+}
+
+.site-nav {
+    pointer-events: auto;
+    padding: 0.8rem 1.7rem 0.8rem 6rem;
+    background: linear-gradient(
+        to right,
+        transparent 0%,
+        color-mix(in srgb, var(--header-tint, #ffffff) 75%, transparent) 45%,
+        var(--header-tint, #ffffff) 80%
+    );
+}
+
+@supports not (background: color-mix(in srgb, red 50%, transparent)) {
+    .site-nav {
+        background: linear-gradient(to right, transparent, var(--header-tint, #ffffff) 80%);
+    }
+}
+
+.site-nav ul {
+    display: flex;
+    align-items: center;
+    gap: 1.8rem;
+}
+
+.site-nav a {
+    font-size: clamp(14px, 12.5px + 0.3vw, 17px);
+    font-weight: 400;
+    color: rgba(0, 0, 0, 0.82);
+    text-decoration: none;
+    padding-bottom: 2px;
+    border-bottom: 1px solid transparent;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+    color: #000;
+    border-bottom-color: currentColor;
+}
+
+/* Hamburger: hidden until the nav no longer fits */
+.site-menu {
+    display: none;
+    order: 2;
+    pointer-events: auto;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 34px;
+    height: 30px;
+    margin: 0.9rem 1.7rem;
     background: transparent;
     border: 0;
     cursor: pointer;
-    padding: 0;
 }
 
 .site-menu:focus-visible {
@@ -179,222 +423,60 @@ p {
     outline-offset: 4px;
 }
 
-.marquee {
-    min-height: 10rem;
-    min-width: 100%;
-    overflow: hidden;
-    position: relative;
-  }
-  
-  .marquee div {
+.site-menu__bar {
     display: block;
-    width: 200%;
-    height: fit-content;
-  
-    position: absolute;
-    overflow: hidden;
-  
-    animation: marquee 20s linear infinite;
-  }
-  
-  .marquee span {
-    float: left;
-    width: 50%;
-    margin: 20px 0;
-  }
-  
-  @keyframes marquee {
-    0% { left: 0; }
-    100% { left: -100%; }
-  }
-
-.surrounding-elements {
-    padding: 10px;
-    margin: 10px;
-    border: 1px solid black;
-    background-color: #eee;
-    color: black;
-    }
-    .surrounding-elements a {
-    display: inline-block;
-    padding: 10px;
-    margin: -10px;
-    border: none;
-    background-color: transparent;
-    color: #366EC3;
-    text-decoration: none;
-    }
-    .surrounding-elements a:hover {
-    background-color: #555;
-    color: white;
+    width: 100%;
+    height: 2px;
+    background: rgba(0, 0, 0, 0.82);
+    transition: transform 0.2s ease, opacity 0.2s ease;
 }
 
-/* Add styles for interactive elements (e.g., hover effects) */
-a:hover {
-    color: #555;
-}
+.site-menu[aria-expanded="true"] .site-menu__bar:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.site-menu[aria-expanded="true"] .site-menu__bar:nth-child(2) { opacity: 0; }
+.site-menu[aria-expanded="true"] .site-menu__bar:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
-/* Add styles for the toggle button */
-#menu-toggle {
-    display: none;
-    font-size: 30px;
-    background-color: transparent;
-    border: none;
-    cursor: pointer;
-}
-
-/* Add styles for the responsive navigation menu */
-nav.open ul {
-    display: block;
-}
-
-@media screen and (max-width: 768px) {
-    nav {
-        text-align: center;
+@media (max-width: 800px) {
+    .site-menu {
+        display: flex;
     }
 
-    nav ul {
+    .site-nav {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        padding: 0;
+        background: var(--header-tint, #ffffff);
+        border-bottom-left-radius: 3px;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    }
+
+    .site-nav[hidden] {
         display: none;
     }
 
-    nav.open ul {
-        display: block;
+    .site-nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        padding: 0.4rem 2.5rem 1rem 1.7rem;
     }
 
-    #menu-toggle {
-        display: inline-block;
+    .site-nav li {
+        padding: 0.7rem 0;
+    }
+
+    .content-wrapper {
+        padding: 0 16px 3rem;
+    }
+
+    .column,
+    .column_photo,
+    .figure-wide {
+        padding: 12px 0;
     }
 }
 
-#dropdown-menu{
-    position: fixed;
-    right: 25px;
-    top: 10px;
-    width: 200px;
-    background-color: rgba(0, 0, 0, 0.6);
-    border-radius: 2px;
-    z-index: 1;
-}
-
-#dropdown-menu:not([hidden]) {
-    display: block;
-}
-
-li {
-    padding: 12px 16px;
-}
-
-li a{
-    color: white;
-    text-decoration: none;
-    font-size: 2rem;
-    font-weight: 300;
-}
-
-ul{
-    list-style-type: none;
-}
-
-/* Add styles for full-screen sections */
-.full-screen-section {
-    width: 100%;
-    min-height: 100vh; /* vh stands for viewport height */
-    position: relative;
-    max-width: 100%;
-}
-
-.content-wrapper{
-    padding: 0 30px;
-}
-
-.home-bg {
-    background-image: url('././img/IMG_9757.jpeg');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-
-.research-bg {
-    background-color: #4A8FE7;
-}
-
-.code-bg {
-    background-color: #A6D59F;
-} 
-
-.publications-bg {
-    background-color: #F3D85C;
-} 
- 
-.field-bg {
-    background-color: #FFD6D6;
-}
-
-.teaching-bg {
-    background-color: #D3C9FF;
-} 
-
-.custom-links {
-    font-weight: 300;
-    color: #45a15c;
-    margin-bottom: 1.4px;
-    text-decoration: none;
-}
-
-
-.columns {
-    display: flex;
-}
-
-.column {
-    flex: 1;
-    display: flex;
-    padding: 20px; 
-    align-items: center; /* Center images vertically */
-    justify-content: center; /* Center images horizontally */
-}
-
-.column img {
-    /* width: 100%; */
-    max-height: 650px; 
-    /* height: 100%; */
-    max-width: 1200px;
-    object-fit: contain; 
-}
-
-
-.columns_photo {
-    display: flex;
-}
-
-.column_photo {
-    flex: 1;
-    display: flex;
-    padding: 20px; 
-    align-items: center; /* Center images vertically */
-    justify-content: center; /* Center images horizontally */
-}
-
-.column_photo img {
-    width: 100%;
-    height: 100%;
-    max-width: 1250px;
-    object-fit: contain; 
-}
-
-
-
-.field-grid{
-    padding: 0px 20px; 
-    display: grid; 
-    grid-template-columns: 50% 50%; 
-    column-gap: 20px; 
-    row-gap: 20px;
-}
-
-.caption-columns{
-    margin-bottom: 5px; 
-}
+/* ---- Spinning glyph ---- */
 
 .rotating {
     display: inline-block;
@@ -406,36 +488,29 @@ ul{
     to   { transform: rotate(360deg); }
 }
 
-figure {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: 100%;
-}
+/* ---- Respect users who ask for less motion ---- */
 
-figcaption {
-    text-align: center;
-    font-weight: 300;
-    font-size: 1.8rem;
-    margin: 5px 0 0 0;
-    flex: 1;
-    display: block;
-    align-items: center;
-    max-height: 100%;
-  }
-figcaption a {
-    font-weight: 300;
-    font-size: 1.8rem;
-    color: #45a15c;
-    text-decoration: none;
-}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
 
-@media (max-width: 1000px) {
-    .columns {
-        flex-direction: column;
+    .marquee div,
+    .rotating { animation: none; }
+
+    .marquee div {
+        position: static;
+        width: 100%;
     }
 
-    .columns_photo {
-        flex-direction: column;
-    }
-} 
+    .marquee span:nth-child(2) { display: none; }
+
+    .site-header,
+    .site-menu__bar,
+    .img-link,
+    .notebook { transition: none; }
+
+    .site-header,
+    .img-link:hover,
+    .img-link:focus-visible,
+    .notebook:hover,
+    .notebook:focus-within { transform: none; }
+}
